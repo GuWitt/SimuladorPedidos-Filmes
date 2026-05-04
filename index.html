@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimuladorPedido</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <!-- Conteiner principal da página-->
+    <div class="Container">
+        <!-- Título principal-->
+         <h1>  Simulador de Pedido do TDS261T </h1>
+         <!-- Subtitulo-->
+          
+     </div>  
+       
+
+        
+      <!-- Area que contem todos os produtos -->
+       <div class ="cards">
+            
+            <!-- Card = produto-->
+            <!-- Usamos label para que cliclar no card marque checkbox-->
+            <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+             <span> R$ 32,50 </span>
+                <input type="Checkbox" id="Ultimato">
+               <!-- imagem do produto -->
+             <img src="Assets/Ultimato.png" alt="Ultimato">
+             <!-- nome do produto -->
+              <h2> Vingadores Ultimato </h2>
+              <p> ano: 2019, gênero: ação, drama, e Herois </p>   
+              <!-- Preço -->
+               
+            </label>
+            
+            <!-- batata frita -->
+            <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+                  <span> R$ 32,50 </span>
+             <input type="Checkbox" id="HarryPotter">
+              <!-- imagem do produto -->
+             <img src="Assets/HarryPotter.png" alt="HarryPotter">
+             <!-- nome do produto -->
+              <h2> Harry Potter </h2>
+              <p> ano: 2001, gênero: ação, drama </p>   
+              <!-- Preço -->
+              
+            </label>
+
+            <!-- Refri -->
+            <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+             <span> R$ 32,50 </span>
+                <input type="Checkbox" id="MichaelJackson">
+              <!-- imagem do produto -->
+             <img src="Assets/MJ.png" alt="MichaelJackson">
+             <!-- nome do produto -->
+              <h2> Michael Jackson </h2>
+              <p> ano: 2026, gênero: drama, musical </p>   
+              <!-- Preço -->
+               
+            </label>
+
+            <!-- Nuggets -->
+            <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+             <span> R$ 32,50 </span>
+                <input type="Checkbox" id="StarWars">
+              <!-- imagem do produto -->
+             <img src="Assets/StarWars.png" alt="StarWars">
+             <!-- nome do produto -->
+              <h2> Star Wars O Despertar da Força  </h2>
+              <p>ano:2015, gênero: SCI, espacial  </p>   
+         <!-- Preço -->
+            </label>
+             
+         <!-- Sorvete -->
+            <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+             <span> R$ 32,50 </span>
+                <input type="Checkbox" id="WillyWonka">
+              <!-- imagem do produto -->
+             <img src="Assets/WillyWonka.png" alt="WillyWonka">
+             <!-- nome do produto -->
+              <h2> Willy Wonka: a fantastica fabrica de chocolate  </h2>
+              <p> ano:1971, gênero: drama, fantasia </p>   
+         <!-- Preço -->
+             </label>
+
+         <label class="card">
+                <!-- Checkbox que identifica se o item está selecionado-->
+             <span> R$ 32,50 </span>
+                <input type="Checkbox" id="VF">
+               <!-- imagem do produto -->
+             <img src="Assets/VF.png" alt="VF">
+             <!-- nome do produto -->
+              <h2> Velozes e Furiosos 7 </h2>
+              <p> ano: 2015, gênero: adrenalina, ação </p>   
+              <!-- Preço -->
+               
+            </label>
+
+         </div>
+       <!-- BOTÃO que chama a função calcular() para somar o pedido-->
+         <!-- Botão que chama a função calcular() para somar o pedido-->
+        <button onclick = "calcular()"> Calcular Pedido</button>
+        <!-- Área de resultado do pedido-->
+        <div id="resultado" class="resultado"></div>
+     <script src="script.js"></script>
+</body>
+</html>
